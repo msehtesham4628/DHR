@@ -30,3 +30,4 @@ const TrendChart: React.FC<TrendChartProps> = ({ data }) => {
 };
 
 export default TrendChart;
+

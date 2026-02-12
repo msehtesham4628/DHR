@@ -80,3 +80,4 @@ const PracticeSummaryCard: React.FC<PracticeSummaryCardProps> = ({ practice }) =
 };
 
 export default PracticeSummaryCard;
+

@@ -33,3 +33,4 @@ A polished React + TypeScript dashboard component for dental practice management
 -   **Documentation**: 10 minutes (README and walkthrough).
 
 Total: ~120 minutes.
+

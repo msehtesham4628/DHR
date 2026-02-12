@@ -10,3 +10,4 @@ export interface PracticeSummary {
   monthlyTrend: number[]; // length 6, e.g., [10, 12, 8, 15, 18, 20]
   recommendations?: string[]; // Optional extra field for design
 }
+
